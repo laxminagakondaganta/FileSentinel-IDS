@@ -1,0 +1,20 @@
+# Ignore environment files
+tok.env
+
+# Ignore runtime files
+users.json
+client_config.json
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environment folder
+venv/
+.env/
+.venv/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
